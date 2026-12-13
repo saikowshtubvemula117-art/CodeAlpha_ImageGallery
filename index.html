@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>My Image Gallery</h1>
+    <p>Click any picture to view it full size.</p>
+  </header>
+
+  <nav class="filters" aria-label="Filter images by category">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="Cars">Cars</button>
+    <button class="filter-btn" data-filter="Bikes">Bikes</button>
+    <button class="filter-btn" data-filter="Cricketer">Animals</button>
+  </nav>
+
+  <main class="gallery">
+    <figure class="item" data-category="Cars">
+      <img src="images/car1.jpg" alt="Mountains at sunrise" loading="lazy">
+      <figcaption>B M W</figcaption>
+    </figure>
+    <figure class="item" data-category="Bikes">
+      <img src="images/bike1.jpg" alt="City skyline at dusk" loading="lazy">
+      <figcaption>GT 650</figcaption>
+    </figure>
+    <figure class="item" data-category="Cricketer">
+      <img src="images/Thala.jpg" alt="Fish in the sea" loading="lazy">
+      <figcaption>Thala</figcaption>
+    </figure>
+    <figure class="item" data-category="Cars">
+      <img src="images/car2.jpg" alt="Forest and lake" loading="lazy">
+      <figcaption>Range Rover</figcaption>
+    </figure>
+    <figure class="item" data-category="Bikes">
+      <img src="images/bike2.jpg" alt="Night city lights" loading="lazy">
+      <figcaption>Z 900</figcaption>
+    </figure>
+    <figure class="item" data-category="Cricketer">
+      <img src="images/King.jpg" alt="Bird on a branch" loading="lazy">
+      <figcaption>King</figcaption>
+    </figure>
+    <figure class="item" data-category="Cars">
+      <img src="images/car3.jpg" alt="Desert dunes" loading="lazy">
+      <figcaption>Mustang</figcaption>
+    </figure>
+    <figure class="item" data-category="Bikes">
+      <img src="images/bike3.jpg" alt="Bridge over the river" loading="lazy">
+      <figcaption>Yamaha rx100</figcaption>
+    </figure>
+    <figure class="item" data-category="Cricketer">
+      <img src="images/Hitman.jpg" alt="Butterfly on a flower" loading="lazy">
+      <figcaption>Hitman</figcaption>
+    </figure>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="close" id="close" aria-label="Close">&times;</button>
+    <button class="nav prev" id="prev" aria-label="Previous image">&#10094;</button>
+    <figure class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="nav next" id="next" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
